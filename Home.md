@@ -7,6 +7,7 @@
 En el explorador, use la dirección del archivo, ejemplo:
 https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
 y pongale estre fragmento al inicio: http://htmlpreview.github.com/?
+
 Al final la dirección va quedar como:
 http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
 
