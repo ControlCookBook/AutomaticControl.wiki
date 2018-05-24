@@ -11,7 +11,7 @@ y pongale estre fragmento al inicio: http://htmlpreview.github.com/?
 Al final la dirección va quedar como:
 http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-de-algebra-de-bloques-JECAMO/blob/master/ALGEBRA%20DE%20BLOQUES.htm
 
-## [Algebra de bloques](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
+## [Algebra de bloques](https://github.com/ControlCookBook/AutomaticControl/wiki/Sistemas-de-segundo-orden)
 [Responder tarea](https://classroom.github.com/a/H7EV9AQN)
 
 ## [Sistemas de segundo orden](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
