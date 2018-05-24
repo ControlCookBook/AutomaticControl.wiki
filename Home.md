@@ -14,4 +14,5 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 ## [Algebra de bloques](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
 [Responder tarea](https://classroom.github.com/a/H7EV9AQN)
 
-
+## [Sistemas de segundo orden](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
+[Responder tarea](https://classroom.github.com/a/VHCwwrqn)
