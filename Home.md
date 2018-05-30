@@ -17,6 +17,6 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 ## [Sistemas de segundo orden](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
 [Responder tarea](https://classroom.github.com/a/VHCwwrqn)
 
-## [Estabilidad de sistemas](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81lgebra-de-Bloques)
+## [Estabilidad de sistemas](https://github.com/ControlCookBook/AutomaticControl/wiki/Estabilidad-de-sistemas)
 [Responder tarea](https://classroom.github.com/a/XCjCSnfd)
 
