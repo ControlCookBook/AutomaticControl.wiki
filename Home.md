@@ -25,3 +25,6 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 ## [Respuesta Error en Sistemas Retroalimentados](https://github.com/ControlCookBook/AutomaticControl/wiki/Respuesta-Error-en-Sistemas-Retroalimentados)
 [Responder tarea](https://classroom.github.com/a/SIetT-9i)
+
+## [Corrección del Error en Sistemas Retroalimentados](https://github.com/ControlCookBook/AutomaticControl/wiki/Respuesta-Error-en-Sistemas-Retroalimentados)
+[Responder tarea](https://classroom.github.com/a/PtkWnQsm)
