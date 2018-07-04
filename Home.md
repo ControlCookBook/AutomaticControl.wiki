@@ -28,3 +28,6 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 ## [Corrección del Error en Sistemas Retroalimentados](https://github.com/ControlCookBook/AutomaticControl/wiki/Correcci%C3%B3n-del-Error-en-Sistemas-Retroalimentados)
 [Responder tarea](https://classroom.github.com/a/PtkWnQsm)
+
+## [Diminución del Error en Sistemas Retroalimentados](https://github.com/ControlCookBook/AutomaticControl/wiki/Correcci%C3%B3n-del-Error-en-Sistemas-Retroalimentados)
+[Responder tarea](https://classroom.github.com/a/TqdSX_UI)
