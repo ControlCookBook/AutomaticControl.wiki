@@ -1,0 +1,1 @@
+Ajuste de valor final con compensador de atraso
