@@ -32,5 +32,5 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 ## [Diminución del Error en Sistemas Retroalimentados](https://github.com/ControlCookBook/AutomaticControl/wiki/Diminuci%C3%B3n-del-Error-de-estado-estacionario-en-sistema-retroalimentados)
 [Responder tarea](https://classroom.github.com/a/TqdSX_UI)
 
-## [Ajuste valor final](https://github.com/ControlCookBook/AutomaticControl/wiki/Diminuci%C3%B3n-del-Error-de-estado-estacionario-en-sistema-retroalimentados)
+## [Ajuste valor final con compensador de atrazo](https://github.com/ControlCookBook/AutomaticControl/wiki/Ajuste-de-valor-final-con-compensador-de-atraso)
 [Responder tarea](https://classroom.github.com/a/5JSzQZs5)
