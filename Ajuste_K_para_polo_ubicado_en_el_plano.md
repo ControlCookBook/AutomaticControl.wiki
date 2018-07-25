@@ -1,0 +1,1 @@
+Ajuste_K_para_polo_ubicado_en_el_plano
