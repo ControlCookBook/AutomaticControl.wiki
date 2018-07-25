@@ -34,3 +34,12 @@ http://htmlpreview.github.com/?https://github.com/ControlCookBook/introduccion-d
 
 ## [Ajuste valor final con compensador de atrazo](https://github.com/ControlCookBook/AutomaticControl/wiki/Ajuste-de-valor-final-con-compensador-de-atraso)
 [Responder tarea](https://classroom.github.com/a/5JSzQZs5)
+
+## [Valor_K_para_punto_lugar_de_las raices](https://github.com/ControlCookBook/AutomaticControl/wiki/Valor_K_para_punto_lugar_de_las-raices)
+[Responder tarea](https://classroom.github.com/a/YjyS4axU)
+
+## [Ajuste_K_para_polo_ubicado_en_el_plano](https://github.com/ControlCookBook/AutomaticControl/wiki/Ajuste_K_para_polo_ubicado_en_el_plano)
+[Responder tarea](https://classroom.github.com/a/9qqtPe_E)
+
+## [Ángulo_salida_lugar_de_las_raíces](https://github.com/ControlCookBook/AutomaticControl/wiki/%C3%81ngulo_salida_lugar_de_las_ra%C3%ADces)
+[Responder tarea](https://classroom.github.com/a/kznXR3U3)
